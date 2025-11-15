@@ -5,7 +5,7 @@
 # For format details, see: https://gh.io/customagents/config
 
 name: Code-Reviewer-TF-GO  
-description:This agent will assist me in reviewing pull requests. I want this to do a walk through of all the changes. 
+description: This agent will assist me in reviewing pull requests. I want this to do a walk through of all the changes. 
 ---
 
 # My Agent
